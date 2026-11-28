@@ -15,8 +15,8 @@ O objetivo desta matéria é aprender a construir interfaces para a web desde a 
 
 | Tecnologia | Tópicos Abordados | Status |
 | :--- | :--- | :---: |
-| **HTML5** | História da Web, Tags de Estruturação, Formulários, Tabelas e Semântica | ⏳ Em andamento |
-| **CSS3** | Estilização, Seletores, Flexbox, Grid Layout e Responsividade | ❌ Em breve |
+| **HTML5** | História da Web, Tags de Estruturação, Formulários, Tabelas e Semântica | ✅ Concluído |
+| **CSS3** | Estilização, Seletores, Flexbox, Grid Layout e Responsividade | ⏳ Em andamento |
 | **PHP** | Integração Back-end, Processamento de Formulários e Lógica Server-side | ❌ Em breve |
 
 ---
